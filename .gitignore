@@ -1,0 +1,28 @@
+# Local projects and unreviewed exports
+/private/
+/raw/
+/local/
+/backups/
+/TunerStudioProjects/
+**/projectCfg/
+**/restorePoints/
+**/DataLogs/
+*.msl
+*.msl.gz
+*.mlg
+*.zip
+*.bak
+*.tmp
+*.log
+*.autosave
+.env
+.env.*
+*.key
+*.pem
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+# Keep only reviewed tune exports in the tracked directory
+*.msq
+!/tunes/snapshots/*.msq
